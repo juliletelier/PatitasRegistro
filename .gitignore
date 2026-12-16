@@ -1,7 +1,0 @@
-target/
-out/
-.idea/
-*.iml
-.env
-*.log
-.DS_Store
