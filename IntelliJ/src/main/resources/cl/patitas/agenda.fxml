@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="cl.patitas.ui.AgendaController" spacing="16" styleClass="pagina" stylesheets="@estilo.css">
+    <VBox spacing="4">
+        <Label text="PATITAS   /   PELUQUERÍA CANINA" styleClass="marca"/>
+        <Label text="Agenda de citas" styleClass="titulo"/>
+        <Label text="Turnos de una hora. Las citas de esta práctica se borran al cerrar la aplicación." styleClass="suave"/>
+    </VBox>
+    <HBox alignment="CENTER_LEFT" spacing="10">
+        <TextField fx:id="buscar" promptText="Buscar por perro, tutor o servicio" HBox.hgrow="ALWAYS" accessibleText="Buscar cita"/>
+        <Button fx:id="nueva" text="Nueva cita" styleClass="primario" onAction="#nueva"/>
+    </HBox>
+    <TableView fx:id="tabla" VBox.vgrow="ALWAYS">
+        <columnResizePolicy><TableView fx:constant="CONSTRAINED_RESIZE_POLICY"/></columnResizePolicy>
+        <columns>
+            <TableColumn fx:id="fecha" text="Día y hora" prefWidth="170"/>
+            <TableColumn fx:id="perro" text="Perro" prefWidth="130"/>
+            <TableColumn fx:id="tutor" text="Tutor" prefWidth="160"/>
+            <TableColumn fx:id="servicio" text="Servicio" prefWidth="140"/>
+            <TableColumn fx:id="precio" text="Estimado (CLP)" prefWidth="140"/>
+        </columns>
+    </TableView>
+    <HBox spacing="10" alignment="CENTER_LEFT">
+        <Label fx:id="contador" styleClass="suave"/>
+        <Region HBox.hgrow="ALWAYS"/>
+        <Button fx:id="editar" text="Editar cita" onAction="#editar"/>
+        <Button fx:id="eliminar" text="Eliminar" onAction="#eliminar" styleClass="peligro"/>
+    </HBox>
+    <Label fx:id="estado" text="Cargando agenda…" wrapText="true" styleClass="estado" maxWidth="Infinity"/>
+</VBox>

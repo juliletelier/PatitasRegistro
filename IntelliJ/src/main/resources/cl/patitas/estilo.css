@@ -1,0 +1,20 @@
+.root { -fx-font-family: "Segoe UI", sans-serif; -fx-font-size: 14px; -fx-background-color: #f8f8f2; -fx-text-fill: #263931; }
+.pagina { -fx-padding: 24; }
+.label { -fx-text-fill: #243c34; }
+.marca { -fx-font-size: 11px; -fx-font-weight: bold; -fx-text-fill: #386758; }
+.titulo { -fx-font-size: 30px; -fx-font-weight: bold; }
+.suave { -fx-text-fill: #4f6058; }
+.button { -fx-background-color: #e3ebe4; -fx-text-fill: #234439; -fx-background-radius: 5; -fx-padding: 8 15; -fx-cursor: hand; }
+.button:hover { -fx-background-color: #d5e3d8; }
+.button.primario { -fx-background-color: #275743; -fx-text-fill: white; -fx-font-weight: bold; }
+.button.primario:hover { -fx-background-color: #17432f; }
+.button.peligro { -fx-background-color: #f6e8e4; -fx-text-fill: #843820; }
+.button:focused { -fx-border-color: #527869; -fx-border-radius: 5; }
+.text-field, .combo-box, .date-picker { -fx-pref-height: 35; }
+.table-view { -fx-fixed-cell-size: 39; -fx-background-color: white; -fx-border-color: #d1dbd1; }
+.table-row-cell:selected { -fx-background-color: #416553; }
+.table-view .column-header { -fx-background-color: #e3ebe4; -fx-pref-height: 36; }
+.table-view .column-header .label { -fx-alignment: CENTER-LEFT; -fx-padding: 0 6; }
+.estado { -fx-background-color: #e9eee6; -fx-padding: 10 12; -fx-background-radius: 5; }
+.importe { -fx-font-size: 18px; -fx-font-weight: bold; }
+.error { -fx-text-fill: #963e26; }

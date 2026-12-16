@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1"
+      fx:controller="cl.patitas.ui.FormularioController" prefWidth="520" spacing="9" styleClass="pagina" stylesheets="@estilo.css">
+    <Label text="PATITAS   /   RESERVAS" styleClass="marca"/>
+    <HBox alignment="CENTER_LEFT" spacing="12">
+        <Label fx:id="titulo" text="Nueva cita" styleClass="titulo"/><Region HBox.hgrow="ALWAYS"/>
+        <MenuButton fx:id="registrados" text="Usar perro registrado"/>
+    </HBox>
+    <Label fx:id="detalle" text="El perro se registrará cuando guardes la cita." styleClass="suave" wrapText="true"/>
+    <HBox spacing="12">
+        <VBox spacing="4" HBox.hgrow="ALWAYS"><Label text="Nombre del perro"/><TextField fx:id="nombrePerro" promptText="Nombre de tu perro"/></VBox>
+        <VBox spacing="4" HBox.hgrow="ALWAYS"><Label text="Nombre del tutor"/><TextField fx:id="nombreTutor" promptText="Nombre de la persona a cargo"/></VBox>
+    </HBox>
+    <HBox spacing="12">
+        <VBox spacing="4" HBox.hgrow="ALWAYS"><Label text="Talla"/><ComboBox fx:id="talla" promptText="Selecciona la talla" maxWidth="Infinity"/></VBox>
+        <VBox spacing="4" HBox.hgrow="ALWAYS"><Label text="Servicio"/><ComboBox fx:id="servicios" promptText="Selecciona el servicio" maxWidth="Infinity"/></VBox>
+    </HBox>
+    <HBox spacing="12">
+        <VBox spacing="4" HBox.hgrow="ALWAYS"><Label text="Día"/><DatePicker fx:id="dia" maxWidth="Infinity"/></VBox>
+        <VBox spacing="4" HBox.hgrow="ALWAYS"><Label text="Bloque de una hora"/><ComboBox fx:id="horas" maxWidth="Infinity" promptText="Selecciona la hora"/></VBox>
+    </HBox>
+    <HBox spacing="12" alignment="CENTER_LEFT" styleClass="estado">
+        <Label text="Estimado en pesos"/><Region HBox.hgrow="ALWAYS"/><Label fx:id="total" text="—" styleClass="importe"/>
+    </HBox>
+    <Label fx:id="error" wrapText="true" minHeight="30" styleClass="error"/>
+    <HBox alignment="CENTER_RIGHT" spacing="10">
+        <Button fx:id="cancelar" text="Cancelar" cancelButton="true" onAction="#cerrar"/>
+        <Button fx:id="guardar" text="Guardar cita" defaultButton="true" onAction="#guardar" styleClass="primario"/>
+    </HBox>
+</VBox>
